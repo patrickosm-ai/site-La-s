@@ -75,7 +75,7 @@ header nav ul li a:hover {
 
 /* --- SEÇÕES PRINCIPAIS --- */
 .hero {
-    background: #333 url('https://drive.google.com/uc?export=view&id=1tjMchfeCpj0fu_PQAbLom3SGqJQePmZ7') no-repeat center center/cover;
+    background: #333 url('https://drive.google.com/uc?export=download&id=1tjMchfeCpj0fu_PQAbLom3SGqJQePmZ7') no-repeat center center/cover;
     color: #fff;
     height: 60vh;
     display: flex;
@@ -190,3 +190,4 @@ footer {
     margin-top: 3rem;
 
 }
+
