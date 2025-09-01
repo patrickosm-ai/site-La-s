@@ -8,7 +8,7 @@
 body {
     font-family: 'Lato', sans-serif; /* Uma fonte limpa, adicione no <head> via Google Fonts */
     line-height: 1.6;
-    background-color: #f9f9f9;
+    background-color: #FFE4C4;
     color: #333;
 }
 
@@ -36,7 +36,7 @@ a {
 /* --- CABEÇALHO E NAVEGAÇÃO --- */
 header {
     background: #fff;
-    padding: 1rem 0;
+    padding: 1rem 0; 
     border-bottom: 1px solid #ddd;
     position: sticky;
     top: 0;
@@ -75,7 +75,7 @@ header nav ul li a:hover {
 
 /* --- SEÇÕES PRINCIPAIS --- */
 .hero {
-    background: #333 url('https://via.placeholder.com/1500x600.png?text=Imagem+de+Viagem+Inspiradora') no-repeat center center/cover;
+    background: #333 url('https://drive.google.com/uc?export=view&id=1tjMchfeCpj0fu_PQAbLom3SGqJQePmZ7') no-repeat center center/cover;
     color: #fff;
     height: 60vh;
     display: flex;
@@ -188,4 +188,5 @@ footer {
     text-align: center;
     padding: 2rem 0;
     margin-top: 3rem;
+
 }
