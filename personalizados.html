@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roteiros Personalizados - Viagem Sob Medida</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Viagem Sob Medida</a>
+            <nav>
+                <ul>
+                    <li><a href="roteiros-prontos.html">Roteiros Prontos</a></li>
+                    <li><a href="personalizados.html">Roteiros Personalizados</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="sobre.html">Sobre Mim</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title">Sua viagem, do seu jeito, dentro do seu orçamento.</h1>
+                <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto;">O serviço de Roteiro Personalizado é a solução para transformar sua ideia de viagem em um plano concreto, detalhado e inteligente. Nós combinamos a sua visão com a nossa expertise para criar um roteiro que otimiza seu tempo, se encaixa no seu bolso e reflete seu estilo de viajar.</p>
+                
+                <h2 class="section-title">Vamos começar a desenhar sua próxima aventura?</h2>
+                <form action="#" method="POST">
+                    <fieldset>
+                        <legend><h3>Parte 1: Informações Básicas</h3></legend>
+                        <div class="form-group">
+                            <label for="nome">Nome Completo:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail para Contato:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                         <div class="form-group">
+                            <label for="destino">Destino(s) desejado(s):</label>
+                            <input type="text" id="destino" name="destino" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                         <legend><h3>Parte 2: Perfil da Viagem</h3></legend>
+                        <div class="form-group">
+                            <label for="duracao">Duração total da viagem (em dias):</label>
+                            <input type="number" id="duracao" name="duracao">
+                        </div>
+                        <div class="form-group">
+                            <label for="objetivo">Principal objetivo da viagem:</label>
+                            <select id="objetivo" name="objetivo">
+                                <option value="ferias">Férias / Relaxar</option>
+                                <option value="aventura">Aventura / Ecoturismo</option>
+                                <option value="cultural">Cultural / Histórica</option>
+                                <option value="gastronomica">Gastronômica</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                     <fieldset>
+                         <legend><h3>Parte 3: Orçamento</h3></legend>
+                        <div class="form-group">
+                            <label for="orcamento">Orçamento médio diário POR PESSOA (sem contar passagens):</label>
+                            <select id="orcamento" name="orcamento">
+                                <option value="economico">Econômico (até R$ 250 / 50€ por dia)</option>
+                                <option value="conforto">Conforto (entre R$ 250 e R$ 500 / 50€ a 100€)</option>
+                                <option value="flexivel">Flexível (acima de R$ 500 / 100€)</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="detalhes">Algo mais que eu precise saber?</label>
+                        <textarea name="detalhes" id="detalhes" rows="5"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Enviar Solicitação</button>
+                </form>
+
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Viagem Sob Medida. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
